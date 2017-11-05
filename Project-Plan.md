@@ -1,1 +1,1 @@
-Project Plan
+12/11/2017 - Create a template MySQL DB. Learn how to communicate DB to Spring boot. 
