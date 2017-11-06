@@ -13,7 +13,7 @@
 
 ### 3) User - Movies Interactions
   - Users shall be able to add movies from IMDB database.
-  - Users shall be able to add tags.
+  - Users shall be able to add/create tags.
   - System shall be able to provide predefined tags.
   - System shall be able to show IMDB info of the movies users added. (IMDB rating, year, movie posters, director etc.) 
   - Users shall be able to choose data type and resolution quality of the movies they added.
