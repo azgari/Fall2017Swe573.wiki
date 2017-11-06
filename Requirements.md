@@ -4,6 +4,7 @@
  - Users shall be able to log in / log out their accounts.
  - Users shall be able to load their picture, personal info and favourite movies.
  - Users shall be able to choose their account status as private or public. 
+ - System shall be able to send error message when user enters invalid password or user name. 
 
 ### 2) User - User Interactions
   - Users shall be able to add friends. 
