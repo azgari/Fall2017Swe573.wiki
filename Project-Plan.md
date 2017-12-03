@@ -17,4 +17,4 @@
 - *Learn how to create user interface.*
 - *Start creating user interface.*
 C:\Users\NedimAzgari\Desktop\SWE-Boun
-[link text](C:\Users\NedimAzgari\Desktop\SWE-Boun "Project_Plan_SWE523")
+[Project Plan](C:\Users\NedimAzgari\Desktop\SWE-Boun\Project_Plan_SWE523.xlsx "Project_Plan_SWE523")
